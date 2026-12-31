@@ -1,0 +1,10 @@
+{
+  "api": 2,
+  "name": "hsuperman",
+  "version": "1.0.0",
+  "title": "Active by model",
+  "size": "content",
+  "reads": [
+    "tasks.board"
+  ]
+}
